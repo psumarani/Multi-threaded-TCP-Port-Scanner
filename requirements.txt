@@ -1,0 +1,5 @@
+colorama>=0.4.6
+
+# Optional: only required for --scan-type syn (raw-socket SYN/stealth scanning).
+# TCP connect scans, UDP scans, and the asyncio engine work without it.
+scapy>=2.5.0
