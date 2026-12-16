@@ -1,5 +1,7 @@
 # Multi-threaded TCP Port Scanner
 
+[![Tests](https://github.com/psumarani/Multi-threaded-TCP-Port-Scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/psumarani/Multi-threaded-TCP-Port-Scanner/actions/workflows/ci.yml)
+
 A production-quality, modular, multithreaded/async port scanner built in
 Python. Supports TCP connect, UDP, and SYN (stealth) scanning, IPv4/IPv6
 targets, Nmap-style timing profiles, service detection, banner grabbing,
